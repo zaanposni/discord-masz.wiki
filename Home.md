@@ -11,6 +11,6 @@ This application can also **manage temporary punishments** just as temp mutes fo
 - [Moderator/Team guide](https://github.com/zaanposni/discord-masz/wiki/Moderator-guide)
 - [Admin guide](https://github.com/zaanposni/discord-masz/wiki/Admin-guide)
 
-## Support
+# Support
 
 Feel free to get in touch with me via our support server https://discord.gg/5zjpzw6h3S or via friend request on discord: **zaanposni#9295**.
