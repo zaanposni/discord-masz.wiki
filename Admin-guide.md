@@ -23,4 +23,4 @@ If you want the application to execute punishments like mutes and bans and manag
 
 ### invalid oauth2 redirect_uri
 If you get this error during authentication against discord, you need to configure valid redirect urls in the discord application portal (see picture)
-<img src="./redirect.png"/>
+<img src="https://i.imgur.com/sKNIsNF.png"/>
