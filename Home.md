@@ -7,9 +7,9 @@ The server members and your moderators can be **notified** individually about th
 The user for whom the case was created can also see it on the website, take a stand and your server is moderated **transparently**. <br/>
 This application can also **manage temporary punishments** just as temp mutes for a variable time you can define.
 
-- [User guide](/User-guide)
-- [Moderator/Team guide](/Moderator-guide)
-- [Admin guide](/Admin-guide)
+- [User guide](https://github.com/zaanposni/discord-masz/wiki/User-guide)
+- [Moderator/Team guide](https://github.com/zaanposni/discord-masz/wiki/Moderator-guide)
+- [Admin guide](https://github.com/zaanposni/discord-masz/wiki/Admin-guide)
 
 ## Support
 
