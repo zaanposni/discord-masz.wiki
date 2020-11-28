@@ -1,6 +1,4 @@
-# User guide
-
-## Simple usage
+# Simple usage
 
 To visit the moderation panel simply open the domain your admin shared with you in a browser of your choice. <br/>
 
@@ -14,6 +12,6 @@ After choosing a guild from the list, you can see a list of all moderation cases
 You can select a case to see further information or comment on it.
 
 
-## Support
+# Support
 
 Feel free to get in touch with me via our support server https://discord.gg/5zjpzw6h3S or via friend request on discord: **zaanposni#9295**.
