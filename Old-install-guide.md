@@ -1,3 +1,5 @@
+# DEPRECATED
+
 # Setup - Installation
 
 The following guide assumes you want to deploy a production environment using docker.
